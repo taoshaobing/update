@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 132,
- "generated": "2026-11-21 14:56:58",
+ "version": 133,
+ "generated": "2026-12-01 08:40:56",
  "dramas": [
   {
    "name": "我们的留学生活——在日本的日子",
@@ -2589,6 +2589,14 @@
     {
      "title": "今天是太阳雨（jiujusz.com·国语）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI3NDg1Lmh0bWw="
+    },
+    {
+     "title": "今天是太阳雨（68影院·国语·播放页）",
+     "url": "b64:aHR0cHM6Ly93d3cuNjh2b2QuY29tL3ZvZC9wbGF5Lzk2OTYxLTEtMS5odG1s"
+    },
+    {
+     "title": "今天是太阳雨（青苹果影院·国语）",
+     "url": "b64:aHR0cHM6Ly9mamd1YW5nZ2FvLmNvbS92b2RkZXRhaWwvMTE5MTYwLmh0bWw="
     }
    ]
   },
