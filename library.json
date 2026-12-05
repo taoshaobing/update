@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 137,
- "generated": "2026-12-01 08:42:54",
+ "version": 138,
+ "generated": "2026-12-05 09:41:27",
  "dramas": [
   {
    "name": "我们的留学生活——在日本的日子",
@@ -2473,6 +2473,44 @@
     {
      "title": "交锋（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA1MzE2Lmh0bWw="
+    }
+   ]
+  },
+  {
+   "name": "狮子山下",
+   "orig": "Below the Lion Rock",
+   "year": "1972",
+   "episodes": 188,
+   "genre": "港剧 / 单元剧 / 实况写实",
+   "rating": "9.2",
+   "region": "其他",
+   "cast": [
+    "合集各集主演不同",
+    "许鞍华（导演）",
+    "方育平（导演）",
+    "敬海林（导演）"
+   ],
+   "desc": "香港电台（RTHK）电视部自1972年10月首播的经典实况电视剧单元剧系列，被公认为港剧黄金年代的标杆与香港社会的活历史。早期围绕黄大仙横头磡徙置区老知识分子“德叔”一家，1977年后转为独立单元剧，以“单元故事”写尽香港草根市民的苦乐与时代变迁，主题曲《狮子山下》（顾嘉煇曲、黄霑词、罗文唱）成为一代香港精神象征。全系列粤语原声。",
+   "links": [
+    {
+     "title": "《狮子山下》经典重温（1973）第1集：导读+《马路寻宝》B站（粤语原声·全字幕）",
+     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMWtLNDExVjdQcS8="
+    },
+    {
+     "title": "《狮子山下》经典重温（1973）第2集：《永无宁日》+《老友记》+《四轮与八轮》B站（粤语原声·全字幕）",
+     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMTdENHkxWDdudS8="
+    },
+    {
+     "title": "《狮子山下·老犁》(1978) B站（粤语原声·方育平导演）",
+     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMXNRRFBZSEVuVi8="
+    },
+    {
+     "title": "《狮子山下·渔家》(1975) B站（粤语原声·石坚/郭锋主演）",
+     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMU1nNEM2ekVrSC8="
+    },
+    {
+     "title": "《狮子山下》之《下一代》(1979·全5集单元故事) B站（粤语原声·任达华/郑裕玲/郑则仕/吕良伟主演）",
+     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMTZjNDExVDdkcy8="
     }
    ]
   }
