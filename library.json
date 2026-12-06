@@ -1,6 +1,6 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 140,
+ "version": 141,
  "generated": "2026-12-06 09:19:04",
  "dramas": [
   {
@@ -2528,7 +2528,7 @@
     "克蕾曼丝·波西",
     "安娜·沙利耶"
    ],
-   "desc": "《行尸走肉》衍生剧：达里尔·迪克森（弩哥）漂洋过海来到法国，在陌生土地上寻找归途；第二季与卡妈重逢，第三季两人来到西班牙继续寻找家园的旅程。共三季，含第一季6集、第二季6集、第三季7集。",
+   "desc": "《行尸走肉》衍生剧，主角达里尔·迪克森（诺曼·瑞杜斯 饰，昵称“弩哥”）。第一季流落法国寻找归途；第二季与卡萝尔重逢；第三季两人转赴西班牙继续寻家之旅。共三季：第一季6集、第二季6集、第三季7集（2023-2025）。",
    "links": [
     {
      "title": "天狼影院·第一季（2023·6集·原声）",
@@ -2543,8 +2543,16 @@
      "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC82ODUzLmh0bWw="
     },
     {
-     "title": "极速影视·第一季（2023·6集·原声）",
+     "title": "极速影视·第一季（2023·5集·原声）",
      "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIzODIxLmh0bWw="
+    },
+    {
+     "title": "极速影视·第二季（2024·6集·原声）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIyMjgxLmh0bWw="
+    },
+    {
+     "title": "极速影视·第三季（2025·7集·原声）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzY4MTkuaHRtbA=="
     }
    ]
   }
