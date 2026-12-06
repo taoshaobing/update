@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 138,
- "generated": "2026-12-05 09:41:27",
+ "version": 140,
+ "generated": "2026-12-06 09:19:04",
  "dramas": [
   {
    "name": "我们的留学生活——在日本的日子",
@@ -2511,6 +2511,40 @@
     {
      "title": "《狮子山下》之《下一代》(1979·全5集单元故事) B站（粤语原声·任达华/郑裕玲/郑则仕/吕良伟主演）",
      "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMTZjNDExVDdkcy8="
+    }
+   ]
+  },
+  {
+   "name": "弩哥传",
+   "orig": "The Walking Dead: Daryl Dixon",
+   "year": "2023-2025",
+   "episodes": 19,
+   "genre": "恐怖 / 剧情 / 冒险",
+   "rating": "",
+   "region": "美剧",
+   "cast": [
+    "诺曼·瑞杜斯",
+    "梅丽莎·麦克布莱德",
+    "克蕾曼丝·波西",
+    "安娜·沙利耶"
+   ],
+   "desc": "《行尸走肉》衍生剧：达里尔·迪克森（弩哥）漂洋过海来到法国，在陌生土地上寻找归途；第二季与卡妈重逢，第三季两人来到西班牙继续寻找家园的旅程。共三季，含第一季6集、第二季6集、第三季7集。",
+   "links": [
+    {
+     "title": "天狼影院·第一季（2023·6集·原声）",
+     "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC84NjQwLmh0bWw="
+    },
+    {
+     "title": "天狼影院·第二季（2024·6集·原声）",
+     "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC8xNTE4OS5odG1s"
+    },
+    {
+     "title": "天狼影院·第三季（2025·7集·原声）",
+     "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC82ODUzLmh0bWw="
+    },
+    {
+     "title": "极速影视·第一季（2023·6集·原声）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIzODIxLmh0bWw="
     }
    ]
   }
