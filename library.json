@@ -1,6 +1,6 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 141,
+ "version": 142,
  "generated": "2026-12-06 09:19:04",
  "dramas": [
   {
@@ -2553,6 +2553,33 @@
     {
      "title": "极速影视·第三季（2025·7集·原声）",
      "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzY4MTkuaHRtbA=="
+    }
+   ]
+  },
+  {
+   "name": "失眠",
+   "orig": "The Sleep Curse",
+   "year": "2017",
+   "episodes": 1,
+   "genre": "恐怖 / 惊悚",
+   "rating": "",
+   "region": "港片",
+   "cast": [
+    "黄秋生",
+    "卫诗雅",
+    "吴俐璇",
+    "林家栋",
+    "麦子乐"
+   ],
+   "desc": "邱礼涛执导、黄秋生主演的香港恐怖片。大学教授林惜家研究「长时间不睡觉」的方法，前女友突然现身求助——其家人全患上致命失眠症，末期患者会陷入失常、极具攻击性。为探究真相，他展开连串恐怖实验，却牵出45年前日占时期一对孪生姐妹的伦常惨案。粤语对白，香港III级。",
+   "links": [
+    {
+     "title": "失眠（酷客影院·粤语）",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEwODQ5OS5odG1s"
+    },
+    {
+     "title": "失眠（酷客影院·国语）",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEwODQ4Ni5odG1s"
     }
    ]
   }
