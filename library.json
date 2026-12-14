@@ -1,8 +1,34 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 142,
- "generated": "2026-12-06 09:19:04",
+ "version": 143,
+ "generated": "2026-12-14 15:27:54",
  "dramas": [
+  {
+   "name": "烟囱小镇的普佩尔",
+   "orig": "えんとつ町のプペル / Poupelle of Chimney Town",
+   "year": "2021",
+   "episodes": 1,
+   "genre": "动画 / 奇幻 / 家庭",
+   "rating": "8.1",
+   "region": "日剧",
+   "cast": [
+    "芦田爱菜",
+    "窪田正孝",
+    "伊藤沙莉",
+    "藤森慎吾"
+   ],
+   "desc": "改编自西野亮广绘本的日本动画电影。烟囱小镇常年被浓雾笼罩，居民看不见星空；垃圾人普佩尔与少年鲁必奇结为朋友，两人为寻找“星星”踏上冒险。全手绘制作，画面与音乐温暖治愈。",
+   "links": [
+    {
+     "title": "（极速影视·日语原声中字）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIyNjE0Lmh0bWw="
+    },
+    {
+     "title": "（酷客影院·日语原声中字）",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzE2NjEzLmh0bWw="
+    }
+   ]
+  },
   {
    "name": "我们的留学生活——在日本的日子",
    "orig": "我们的留学生活-在日本的日子",
