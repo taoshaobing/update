@@ -1,13 +1,13 @@
 {
- "versionCode": 37,
- "versionName": "2.28.0",
- "notes": "修复含中文路径的片源无法播放（如酷客影院《孤独的美食家 第四季》）；剧库更新至 v105（新增《孤独的美食家》第1~8季/第10季）",
- "size": 24371983,
+ "versionCode": 38,
+ "versionName": "2.29.0",
+ "notes": "界面全新改版：雾白蓝配色、2列网格剧库卡片、图标底部导航、首页搜索框、详情页更清爽；设置新增「关于」显示当前版本号 + 手动检查更新；更新地址默认预填 6 个地址",
+ "size": 24380959,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-11-06 11:49"
+ "published": "2026-12-20 16:39"
 }
