@@ -1,13 +1,13 @@
 {
- "versionCode": 39,
- "versionName": "2.29.1",
- "notes": "修复：更新地址默认预填导致失去离线更新能力——在线地址全部不可用时自动回退内置剧库（离线更新）；在线源不可用不再只报失败。",
- "size": 24380959,
+ "versionCode": 40,
+ "versionName": "2.30.0",
+ "notes": "剧库卡片加真实剧照封面（101/109 部有封面，磁盘缓存离线可看）；无封面剧保留渐变占位色块。",
+ "size": 24386211,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-20 19:26"
+ "published": "2026-12-21 09:04"
 }
