@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 143,
- "generated": "2026-12-14 15:27:54",
+ "version": 148,
+ "generated": "2026-12-18 15:07:13",
  "dramas": [
   {
    "name": "烟囱小镇的普佩尔",
@@ -20,14 +20,11 @@
    "desc": "改编自西野亮广绘本的日本动画电影。烟囱小镇常年被浓雾笼罩，居民看不见星空；垃圾人普佩尔与少年鲁必奇结为朋友，两人为寻找“星星”踏上冒险。全手绘制作，画面与音乐温暖治愈。",
    "links": [
     {
-     "title": "（极速影视·日语原声中字）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIyNjE0Lmh0bWw="
-    },
-    {
      "title": "（酷客影院·日语原声中字）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzE2NjEzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTQvNDRhM2I5ZjlhNTQ1NjRiMzBmOGE4N2U5YTVmYTA4MGMuanBn"
   },
   {
    "name": "我们的留学生活——在日本的日子",
@@ -90,7 +87,8 @@
      "title": "《空枪粤语》电影全集在线观看_天狼影院（粤语）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI2NTgyLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDkwOS0xLzhhYmFmZWExZmFlOGM5OTllZTI2NWVlZDgzNzU3YWM5LmpwZw=="
   },
   {
    "name": "玫瑰战争",
@@ -113,7 +111,8 @@
      "title": "玫瑰战争（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyNTA1OC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYxMTA2LTEvNDhiNTFjNmMzMTIxM2FkNDZiNjUzYjU1NmE2NTU1NDQud2VicA=="
   },
   {
    "name": "野狗骨头",
@@ -134,7 +133,8 @@
      "title": "野狗骨头（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEwMjgzNC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNzA1LTEvNzhiYzliMzEyMDU2NjI2NmFmMWY3Mjc3ZmQxZjI4Zjcud2VicA=="
   },
   {
    "name": "琅琊榜",
@@ -165,7 +165,8 @@
      "title": "琅琊榜（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNDczODYuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTE0LzcwNDMxYjM2NzRiOTI5NWEwMzU2MTYxZWRlM2IyNzIzLmpwZw=="
   },
   {
    "name": "长安十二时辰",
@@ -185,10 +186,12 @@
    "desc": "天宝三载上元节前夕，长安城混入可疑人员，死囚张小敬临危受命与少年天才李必联手，必须在十二时辰内揪出幕后黑手。马伯庸同名小说改编，服化道精良的国产古装悬疑巅峰之作。",
    "links": [
     {
-     "title": "长安十二时辰（极速影视）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIzODYxLmh0bWw="
+     "site": "酷客影院",
+     "title": "长安十二时辰",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzE1MDE5Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTEvYjIzZmMzZGJiYTA1MGRkN2ZmMmZiMzQzZWMwMDNkZTIuanBn"
   },
   {
    "name": "庆余年",
@@ -220,7 +223,8 @@
      "title": "庆余年（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvOTg3NDAuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwMzI2LTEvMGIwNzMzNDQ5NjY3MzVkYWZmMWY2YjY4ZGMzZjI2NWIuanBn"
   },
   {
    "name": "隐秘的角落",
@@ -243,7 +247,8 @@
      "title": "隐秘的角落（天狼移动）",
      "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC84NDQwLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0yL2Y5ZTljZTdmNjhjYjdlYzZlM2EyMDJmOTFhYzcxZjBmLmpwZw=="
   },
   {
    "name": "沉默的真相",
@@ -269,7 +274,8 @@
      "title": "（天狼影院·国语）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNDA3MTguaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTIvM2IzM2Y1YzVlYmFjYjBjNzY1MTk1NWU1MDVlNGExMTUuanBn"
   },
   {
    "name": "三悦有了新工作",
@@ -294,7 +300,8 @@
      "title": "三悦有了新工作（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzI5MzkyLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTcvN2YxN2NjNTVkYWU1ZTRjZmI4MzZmOWI5NGYwYTc2NDIuanBn"
   },
   {
    "name": "凡人歌",
@@ -315,14 +322,11 @@
    "desc": "正午阳光出品的现实题材都市剧，改编自纪静蓉小说《我不是废柴》。当了五年全职主妇的沈琳（殷桃 饰）遭遇丈夫那伟（王骁 饰）失业，夫妻双双无业、二胎房贷压顶，她摆摊卖卤货实现再就业；名校毕业的公务员沈磊（秦俊杰 饰）因安于现状被妻子离婚，辞职隐居终南山；百万年薪程序员那隽（张哲华 饰）因高强度工作患上惊恐症。三对30、40岁都市男女被生活围追堵截，努力自救、寻找人生方向。",
    "links": [
     {
-     "title": "凡人歌 全37集在线观看（多线路） - GimyTube",
-     "url": "b64:aHR0cHM6Ly9naW15LnR1YmUvcmVzLzI5OTc2MC5odG1s"
-    },
-    {
      "title": "《凡人歌》电视剧全集在线观看 - 天狼影院",
      "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC85OTczMy5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yNS85ZDJhOTIxYzRkZDk0ODBmNDZkZjA4ZjYzZTc4MzM2YS5qcGc="
   },
   {
    "name": "兰香如故",
@@ -346,7 +350,8 @@
      "title": "兰香如故（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyNDE2OC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYxMDI5LTEvMzBiMjk4ODE4NjAyZTgzMmFhMjRhZTMyN2M4YjllZDIud2VicA=="
   },
   {
    "name": "主角",
@@ -370,7 +375,8 @@
      "title": "《主角》电视剧全集在线观看 - 天狼影院",
      "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC8xMTQzODYuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDUxMC0xLzc3YTc1OGUwMzQwMzgyZTEzNGZiNjdiMGFjNjVhNTZlLmpwZw=="
   },
   {
    "name": "我不是大师",
@@ -394,7 +400,8 @@
      "title": "我不是大师 - 柚子影视",
      "url": "b64:aHR0cHM6Ly93d3cubGFueXV6eC5jb20vdm9kZGV0YWlsLzEwNTI1Ni5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly93dWppbi42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDkyNC0xLzQyMmZkM2IwYjEyODllYTRlOTk1YzU0OTIzMzM0YjJjLmpwZw=="
   },
   {
    "name": "太平年",
@@ -418,7 +425,8 @@
      "title": "太平年 - 天狼影院",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA5OTgyLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDEyMy0xLzYyYjQ0NDAwY2I1Mzk4OTY1YTVkZTc0NDdlOThiNzY1LmpwZw=="
   },
   {
    "name": "给阿嬷的情书",
@@ -444,7 +452,8 @@
      "title": "给阿嬷的情书（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEwMDMwMC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNTIxLTEvNDZiOTIyODVkYTg3MjJhN2YyODA5NDdmNTFmMjlhODgud2VicA=="
   },
   {
    "name": "百花杀",
@@ -464,7 +473,8 @@
      "title": "百花杀（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTE3MDk0Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDcwOS0xLzcyMGEyYzQ4NTU4ZDIxYzA4YmNjZWI5NDI1MTRjOGQ5LmpwZw=="
   },
   {
    "name": "莫离",
@@ -488,7 +498,8 @@
      "title": "莫离（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNDcxODcuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNjA5LTEvMTViMzliOTQzZmU1MTIwZmE3YzY2NzI5MmJiYjE5OGYud2VicA=="
   },
   {
    "name": "御廷谣",
@@ -508,7 +519,8 @@
      "title": "御廷谣（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEwNjQ0OC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNzI4LTEvMmVlZjc1MTNjYmQ2NmQ3ZTcwM2ZhYjFiOGU5NDE5ZjEud2VicA=="
   },
   {
    "name": "玉簟秋",
@@ -540,7 +552,8 @@
      "title": "《玉簟秋》电视剧汉语普通话高清观看免费在线完整版全集 - 大猫影院",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyMTUwOS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTAxMi0xL2JhNWU0MzVlYTYxMWM3ZWFkZDJjMzNmOGY5ZjU3YzZkLmpwZw=="
   },
   {
    "name": "反人类暴行",
@@ -567,7 +580,8 @@
      "title": "反人类暴行（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA2OTA0Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMjEzLTEvY2MzOGU5Njg5ZDQ3NGRiMWVhZTRlNmYwMTMwNzE0MjMuanBn"
   },
   {
    "name": "唐宫奇案之青雾风鸣",
@@ -590,7 +604,8 @@
      "title": "（酷客影院）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEyMTA4NC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDIwNi0xLzEwNTIzMTAzYjBhMjk0N2RlYjJlOThiZmIxMTZjOGYyLmpwZw=="
   },
   {
    "name": "谷雨",
@@ -613,7 +628,8 @@
      "title": "《谷雨》全集在线观看 - 极速影视",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEwNzk5Ny5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwODA3LTEvNmU0ZmI4ZmZmODJmNDhiZGNkYzY2YTk4YjJiYTE3M2Iud2VicA=="
   },
   {
    "name": "尚公主",
@@ -639,7 +655,8 @@
      "title": "尚公主（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI2NjM2Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTAyMy0xLzAyYmJhYjg3ZjRhYjBlZWE4YzcwZDM5NWRlYmUxNzU0LmpwZw=="
   },
   {
    "name": "嫁金钗",
@@ -663,7 +680,8 @@
      "title": "嫁金钗（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyMjQ0Ni5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTAxNi0xL2YyOWRjODI2Y2IyOGEyNTg5N2Q4ODNlZTY5NDg1OGQ0LmpwZw=="
   },
   {
    "name": "小城良方",
@@ -689,7 +707,8 @@
      "title": "小城良方（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyMjk0MS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTAyMS0xLzMwZTFiMjY5ZGYxNWNiZGRmMzQ4ZTFjOTQ3MzJjZjJiLmpwZw=="
   },
   {
    "name": "伟大的长征",
@@ -710,7 +729,8 @@
      "title": "伟大的长征（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTIwNDU3Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTAwOS0xLzczMTcxNzFkYzg3OWE3YjNkY2NkMDZmMWI5ZmRiYjU2LmpwZw=="
   },
   {
    "name": "生命树",
@@ -734,7 +754,8 @@
      "title": "生命树（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTEwMjc5Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwMTMwLTEvMGRiMTI4NjAyYjdkZjNkNzczMGQxMTI5YjEwZjI4ZjEud2VicA=="
   },
   {
    "name": "自首真相",
@@ -756,7 +777,8 @@
      "title": "自首真相（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI3NTM0Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTEwNy0xL2Q3ZmViNTUxNTc1MGJlYjdkNjY5OGM3MTM0YTdmYjNkLmpwZw=="
   },
   {
    "name": "蒸蒸日上",
@@ -779,7 +801,8 @@
      "title": "蒸蒸日上（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTIwNTEwLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTAxMC0xLzgwODUzMTY4NGM5YTU0NDQ0NDNlYjJlZWZiZDA5ODcwLmpwZw=="
   },
   {
    "name": "天空之城",
@@ -806,7 +829,8 @@
      "title": "天空之城（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEwOTAzNC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTkvMjUxOTM3M2Y4ODNmMTEzMWQyOTUwMTQyOGE2MDUzMjUuanBn"
   },
   {
    "name": "龙猫",
@@ -829,7 +853,8 @@
      "title": "龙猫（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzUxNjA1Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTE5LzdhNTVkZWYzZmJjYThmMDAwMmRhY2Y2OGZkMDFmNmYzLmpwZw=="
   },
   {
    "name": "东京爱情故事",
@@ -855,7 +880,8 @@
      "title": "东京爱情故事（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNzQ3My5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOC8yY2I3NmYyYjRmNWRkNjU3NDM1ODdhOGEzNWI1YWVlZC5qcGc="
   },
   {
    "name": "听到浪涛",
@@ -889,7 +915,8 @@
      "title": "（大猫影院·日语原声）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzQwMDUzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTIwL2NiYjg4ZTFjYjQzZDYyNTI5NThjMmYzZmIxNmUwOWM4LmpwZw=="
   },
   {
    "name": "悠长假期",
@@ -911,7 +938,8 @@
      "title": "（酷客影院）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzQ3NDAzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTEyL2FkMTJhZmJmZmU0OWM0ZTMzZjg2ODczMGVmYzcwYmUyLmpwZw=="
   },
   {
    "name": "恋爱世纪",
@@ -933,7 +961,8 @@
      "title": "恋爱世纪（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjMwODMuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0xMi9kMGYxMDZhMTk1ZjBiZjc2NWI4NjE5ZDk2NTczMjRlNC5qcGc="
   },
   {
    "name": "幽灵公主",
@@ -957,7 +986,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNzkxNjcuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0yMS8yY2VjNmQzMTI5MWE4M2YyMDUzOWIxOGIzZmEwN2MxYy5qcGc="
   },
   {
    "name": "千与千寻",
@@ -981,7 +1011,8 @@
      "title": "千与千寻（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzM0NzkzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTE3LzI5MDFjYzA0YjFhZTJjMDk1N2I0MzkxYmVmYWJiN2VjLmpwZw=="
   },
   {
    "name": "白色巨塔",
@@ -1003,7 +1034,8 @@
      "title": "（酷客影院）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzU0ODE0Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yNy8wNTBkZjlhMjRhNGY0MjYyYTAyMjUyNWM1Yzc0NDg0My5qcGc="
   },
   {
    "name": "哈尔的移动城堡",
@@ -1026,7 +1058,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA4ODM4Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDEwNC0xL2JhZTY1OGRkNjQzNjY3ZjA2NDVjNTgzNDdlMDkwOWMzLmpwZw=="
   },
   {
    "name": "求婚大作战",
@@ -1049,7 +1082,8 @@
      "title": "求婚大作战 云播（sltjw.cn）",
      "url": "b64:aHR0cHM6Ly93d3cuc2x0ancuY24vdm9kcGxheS84MTU2MC0xLTE1Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zaGFuZGlhbi42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0zMS80ZDY5MzYyYzg2OTFkMzMxMDQ4MDM1YmEzYTkzNzZkZC5qcGc="
   },
   {
    "name": "崖上的波妞",
@@ -1072,7 +1106,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA4MTU4Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTIyNS0xLzlhZTI5MGM4N2Q1Yjg3Yzg0MWNjN2IwODY5OWQ1NWIyLmpwZw=="
   },
   {
    "name": "深夜食堂",
@@ -1098,7 +1133,8 @@
      "title": "深夜食堂（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI2NDE4Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTM4L2MxYWU2MzQyZmEyN2ZhZTU2ZmM3YzAzMjQ4Mzk3ZTAzLmpwZw=="
   },
   {
    "name": "Legal High 胜者即是正义",
@@ -1128,7 +1164,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMzkyMjkuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDI2LTEvZWU5YjQzZWNiNGZjOTdlYzE3ZWQ0NTI2ZTUzNzgwNjguanBn"
   },
   {
    "name": "孤独的美食家",
@@ -1155,7 +1192,8 @@
      "title": "孤独的美食家（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTEyODMxLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNDA0LTEvM2M3NWZiNjU1NjMyY2Y3ZTI3ODlhMWVhMDc0YjNjNWIud2VicA=="
   },
   {
    "name": "倒数第二次恋爱",
@@ -1181,7 +1219,8 @@
      "title": "倒数第二次恋爱（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvODYwNi5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0yMy80NDkwNGQ4N2Q2OTI4ZTY4M2ZhNWEzM2E4YWU2ZTljMi5qcGc="
   },
   {
    "name": "孤独的美食家 第一季",
@@ -1200,7 +1239,8 @@
      "title": "孤独的美食家 第一季（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzMxMTUuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMTI2LTEvM2FiOTA1Y2Y2MDMxZjZlOWZjYjUxOTU5N2ZjNTljZmYuanBn"
   },
   {
    "name": "半泽直树",
@@ -1223,7 +1263,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNzgxMi5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0zMC9kMzA4YjI3MWQwYzc0NmNmMzY0MmZmNDg2MDRmMTRhZi5qcGc="
   },
   {
    "name": "海女",
@@ -1253,7 +1294,8 @@
      "title": "海女（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI3NjIwLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwOTI2LTEvM2Y1OTgzYzg4MzIyNmUzM2JlMDcwMDAwM2Q2YWExMDYuanBn"
   },
   {
    "name": "孤独的美食家 第二季",
@@ -1272,7 +1314,8 @@
      "title": "（天狼影院·日语原声）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIwNi5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS84YTZkN2RhYzE3NjNjN2U3NDFiNzYzN2EzNDUzZDg3My5qcGc="
   },
   {
    "name": "女性决不容许",
@@ -1310,7 +1353,8 @@
      "title": "孤独的美食家 第三季（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIwOC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS9lNDUxYjVjNDQyZjhiMTExYzkzNGVjNTBjNTE0MDY1Yy5qcGc="
   },
   {
    "name": "孤独的美食家 第四季",
@@ -1329,7 +1373,8 @@
      "title": "（酷客影院·日语原声）",
      "url": "b64:aHR0cHM6Ly93d3cuemp5b25nYW8uY29tL3ZvZGRldGFpbC85ODU5OS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTM4LzI0YjAxYjM1MjcyYjM5YjhlOTg4MjgyOGE2YjRmNTU3LmpwZw=="
   },
   {
    "name": "孤独的美食家 第五季",
@@ -1348,7 +1393,8 @@
      "title": "孤独的美食家 第五季（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIzMC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS85MTEyNDE1ZTVmZDNmNTBmZTQ5NTRiODlmM2JkNWU5NC5qcGc="
   },
   {
    "name": "逃避虽可耻但有用",
@@ -1374,7 +1420,8 @@
      "title": "（酷客影院）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEwMTgyMy5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTM0L2JlMmU3MThiZWQ1YzBhMTMxOWFlN2VjZDZmM2U3ZGFmLndlYnA="
   },
   {
    "name": "请与废柴的我谈恋爱",
@@ -1397,7 +1444,8 @@
      "title": "（百度结果）",
      "url": "b64:aHR0cHM6Ly9tLnlpYmV0dGVyLmNvbS92b2RkZXRhaWwvMjA2NDcuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zaGFuZGlhbi42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0zL2RhMzE1NmFjYjE3Nzc3MDY0MDE3NmFmMGNmOGQwNDkzLmpwZw=="
   },
   {
    "name": "四重奏",
@@ -1427,7 +1475,8 @@
      "title": "四重奏（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTc2MS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwODEyLTEvY2VkNjNkZjg3Mzc3NDFlNGFhMDlmMGFhNjMwMTE0MWYucG5n"
   },
   {
    "name": "孤独的美食家 第六季",
@@ -1446,7 +1495,8 @@
      "title": "孤独的美食家 第六季（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIzMy5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS9kMDNhNjcxNWQ1NjQ4YzgwYWM3ZjBkZTQ1NTU2N2EzYi5qcGc="
   },
   {
    "name": "非自然死亡",
@@ -1468,7 +1518,8 @@
      "title": "非自然死亡（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNzczNi5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0zMC80ZmFmNGMyODZiMWY4NjBlYTI5YTRmZDU4ZDRhMzIxMi5qcGc="
   },
   {
    "name": "我是大哥大",
@@ -1494,7 +1545,8 @@
      "title": "我是大哥大（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzMzMzIzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTkvZWExZmE5N2IxMWI3YTUwMjQ2YzE3YTM1ZDUyYWE3MWYuanBn"
   },
   {
    "name": "孤独的美食家 第七季",
@@ -1513,7 +1565,8 @@
      "title": "（天狼影院·原链接保留）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIzNC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS84ZWYzZDc1NDY1ZDEyZWVjMTE2ZDE5ZTcxZDFlM2RiZC5qcGc="
   },
   {
    "name": "轮到你了",
@@ -1535,7 +1588,8 @@
      "title": "轮到你了（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjg3MzkuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS04L2FhZTU0NGVhNjA4YTJkMjViNzU2OGIwOWM2NWVjZDBiLmpwZw=="
   },
   {
    "name": "我的事说来话长",
@@ -1557,7 +1611,8 @@
      "title": "我的事说来话长（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjE1ODYuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0xMS80MzI2MTI3MmUyZGZmNTdlYjRhYjIwYWIzMGVjYjcyMi5qcGc="
   },
   {
    "name": "凪的新生活",
@@ -1579,7 +1634,8 @@
      "title": "凪的新生活（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzc1Mjg3Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTM4L2ZhOGIyYTkwM2M3MWZhOTE3MWFhNDA3NjU0MjgzMTMyLmpwZw=="
   },
   {
    "name": "东京大饭店",
@@ -1609,7 +1665,8 @@
      "title": "东京大饭店（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMzYyNjAuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTIvODJjY2Q1MjRiZGQ0MDY5YTEzNmEyZDIxZWMwY2I1M2QuanBn"
   },
   {
    "name": "孤独的美食家 第八季",
@@ -1628,7 +1685,8 @@
      "title": "（天狼影院·日语原声）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIzNS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS8xMzMxYTEzODllZTY3NjRkNmM2MDkxMmY1ZDhmOWExMi5qcGc="
   },
   {
    "name": "今际之国的爱丽丝",
@@ -1650,7 +1708,8 @@
      "title": "弥留之国的爱丽丝（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA0MjkyLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0zNi9jN2M4NTllOTAyYjkwMGQ5MGExNzQ1YWQ5ODQwYmI0ZC5qcGc="
   },
   {
    "name": "天国与地狱",
@@ -1680,7 +1739,8 @@
      "title": "天国与地狱（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNzUzNy5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTkvYzUxMDRiYTQ3NWU3MzZkZDMzNGQyM2U3ZDIxY2I5MmMuanBn"
   },
   {
    "name": "大豆田永久子与三名前夫",
@@ -1702,7 +1762,8 @@
      "title": "大豆田永久子与三名前夫（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzE4MTUxLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTIvNzZjNDQ2MTRiZTZhN2JiMTdmMWY2ZjMwNjVmMzZjMmIuanBn"
   },
   {
    "name": "短剧开始啦",
@@ -1725,7 +1786,8 @@
      "title": "短剧开始啦（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzUwMjI2Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTE4L2JhOTI5NDRmN2Q2ZjUyYjNhZGQ0NjQwYjAzOWExZDQ4LmpwZw=="
   },
   {
    "name": "女子警察的逆袭",
@@ -1747,7 +1809,8 @@
      "title": "女子警察的逆袭2021（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNzc2NS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0zMC81ZGU3OWEwNDkwYmE3ZWI5M2E0MDg2MTcyMDAyMGU3NC5qcGc="
   },
   {
    "name": "First Love 初恋",
@@ -1783,7 +1846,8 @@
      "title": "（天狼影院·日语原声）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjIzNy5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0yOS9iZmIzZmRkZGJmNTk1MmVmNTllMzUyNjg3MTM0OTU2NS5qcGc="
   },
   {
    "name": "重启人生",
@@ -1811,7 +1875,8 @@
      "title": "重启人生（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyNDAyMi5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYxMTI0LTEvNWM4YWQ1ZWJlNjNjMGU5ZmM1ZTI5NDAwZTE5N2I5MGMuanBn"
   },
   {
    "name": "热点 / 小鎮星熱點",
@@ -1831,7 +1896,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNjE4MDUuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS01L2U3MzkwMDA3MTk5MDdmOGYyNTRhMzU3MzcyOWNmMmY4LmpwZw=="
   },
   {
    "name": "宛如阿修罗",
@@ -1853,7 +1919,8 @@
      "title": "宛如阿修罗（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMzU1ODEuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS00My81MDFlMGVmYTIzM2Q0ZTkzMDA2MDc5YWQ0NGZmODA5Ni5qcGc="
   },
   {
    "name": "直到T恤干了为止",
@@ -1893,7 +1960,8 @@
      "title": "（酷客影院）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzQ3Nzc4Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTEyLzVkMjBjODg4NjliYTZhNmM5ZjJlYjM4NjRhMjg1M2NjLmpwZw=="
   },
   {
    "name": "富贵逼人",
@@ -1923,7 +1991,8 @@
      "title": "富贵逼人（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTEzNDc3Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0zNC9iMThlYTk2NGY1ZmU4MzQ4OTczOWI3MDIzNDQzY2E4Ni5qcGc="
   },
   {
    "name": "猛鬼佛跳墙",
@@ -1954,7 +2023,8 @@
      "title": "猛鬼佛跳墙（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvODEwMTYuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDIwLTE1LzRkYTk3YzdkNmIxYjA1YjQ0NWFhNzM2YjU2NGM2ZTkyLmpwZw=="
   },
   {
    "name": "富贵开心鬼",
@@ -1977,7 +2047,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvODQ2NjguaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNS0xNy8xYzA3OTViOWI0MjVlMGE4MjRlZDUyZWZkZDc5NjkxMy5qcGc="
   },
   {
    "name": "记得香蕉成熟时",
@@ -2005,7 +2076,8 @@
      "title": "记得香蕉成熟时（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNTE0ODguaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi02LzZlZTlhZDdiYWU1YzczMGI4NGFmNjA1MjM1YzUxN2U0LmpwZw=="
   },
   {
    "name": "毒舌大状",
@@ -2030,7 +2102,8 @@
      "title": "《毒舌律师 毒舌大狀粤语》HD云播免费观看 - 天狼影院",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvODI0NTAuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0yMi9lYWI4YzM2MTg0ODEyZTBlOTg3MjY2ZWEzNmRhMzM4YS5qcGc="
   },
   {
    "name": "夜王",
@@ -2055,7 +2128,8 @@
      "title": "《夜王》电影HD云播粤语免费观看 - 天狼影院",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTE0NTgzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDUxNS0xL2M5ZTY2ZTA0ODdjYThmNTE1MTdkOWEwYTNlNDI4YWYxLmpwZw=="
   },
   {
    "name": "金童",
@@ -2075,10 +2149,22 @@
    "desc": "2026 年香港剧情片，张继聪、曾志伟、韦罗莎、林雪、朱栢康主演。（本条为粤语原声版，均经 m3u8 分片实测可播）",
    "links": [
     {
-     "title": "（极速影视·粤语）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzk3OTUyLmh0bWw="
+     "site": "酷客影院",
+     "title": "金童粤语",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEyMzc2NC5odG1s"
+    },
+    {
+     "site": "酷客影院",
+     "title": "金童国语",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEyMzc2My5odG1s"
+    },
+    {
+     "site": "酷客影院",
+     "title": "金童玉女来送祝福",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzk2MzE4Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDQwMi0xL2NiMTU1ZjAxNGI0NGQwNzYzMTAwMTBkNmNjMmMzYTM3LmpwZw=="
   },
   {
    "name": "绝命毒师",
@@ -2109,7 +2195,8 @@
      "title": "（天狼影院）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTI0OTk5Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxMy0yLzYzOGM4ZTJlOTgwMjA2NDBmNTU1Mzc4Y2IzZmZhZTY5LmpwZw=="
   },
   {
    "name": "寡妇湾",
@@ -2132,7 +2219,8 @@
      "title": "寡妇湾（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTE0ODA5Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDUyMC0xLzMyNDk1MjA2N2JmODBhZjI5ZTE0YTJjODM2MzQ0MDcxLmpwZw=="
   },
   {
    "name": "绿灯军团",
@@ -2154,7 +2242,8 @@
      "title": "绿灯军团 - 柚子影视",
      "url": "b64:aHR0cHM6Ly93d3cubGFueXV6eC5jb20vdm9kZGV0YWlsLzEwMzk4Ni5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly93dWppbi42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDgxNy0xLzI1Y2NmZjlkOThmNmQ3ZjgyMGQ1ZjE2ODkwMmJmZGYwLmpwZw=="
   },
   {
    "name": "中头奖还是要上班",
@@ -2171,7 +2260,13 @@
     "玉子妍"
    ],
    "desc": "平凡的营业职员孔恩泰（李浚赫 饰）是弘盛国际营业5组组长，常年夹在上司与后辈之间受尽职场压榨。某天他意外中了13亿韩元乐透头奖，却把巨款当作“坚实的心理保险”，第二天照常打卡上班——从那一刻起，手握底气的他开始整顿职场、硬刚不公，上演轻松又写实的打工人职场喜剧。改编自徐仁荷同名网络漫画，TVING / tvN / HBO Max 播出。",
-   "links": []
+   "links": [
+    {
+     "title": "中头奖还是要上班",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEzMDMxMy5odG1s"
+    }
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDkxMC0xLzY1YjczYjVjZDZlZDkwMTRkNDBjM2QyY2RkYmNkZWU1LmpwZw=="
   },
   {
    "name": "杀手妈妈",
@@ -2210,7 +2305,8 @@
      "title": "铁拳教育 - 天狼影院",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTE1NDEzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDYwNS0xLzY4YzI4MWMxYjE4OTcyNWY5MzU3NGQ3OTEzM2Q1MjU1LmpwZw=="
   },
   {
    "name": "金特务:本色回归",
@@ -2255,7 +2351,8 @@
      "title": "现在不是出轨的问题（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTE3OTQzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNzMxLTEvMGUyOGQ3NGIzMjc3NGZmZDY5MTRmNTUzNjI2YWE5YzUud2VicA=="
   },
   {
    "name": "苦尽柑来遇见你",
@@ -2275,7 +2372,8 @@
      "title": "苦尽柑来遇见你（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvNTkyMDYuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0xMC83ZGQ5NjIwYjUxMTRiMDk3ZDgyMWY1Yjk0ZmRmMmNiOC5qcGc="
   },
   {
    "name": "半熟男女",
@@ -2302,7 +2400,8 @@
      "title": "（酷客影院）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzQyODA3Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTEwLzUxM2YxMDllOWM3MmM5MDM1NDdkZDAxYzM4ZGIwN2E5LmpwZw=="
   },
   {
    "name": "低智商犯罪",
@@ -2322,12 +2421,9 @@
     {
      "title": "低智商犯罪（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzk5Mjg5Lmh0bWw="
-    },
-    {
-     "title": "低智商犯罪（jiebang8.com）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzk5NDAzLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNTA0LTEvNzdhMjZiMjc3ZTAxNmY4Y2U0NDhkOTk3ZDRhZDc3YWMud2VicA=="
   },
   {
    "name": "多喜一家人",
@@ -2348,7 +2444,8 @@
      "title": "多喜一家人（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyNTkxMS5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYxMTE2LTEvNGEzYTE2NzY2YjkyYzVkMWI5MjExM2ExZjBmOWVjZDIud2VicA=="
   },
   {
    "name": "四喜",
@@ -2380,7 +2477,8 @@
      "title": "《四喜》全集在线观看_天狼影院（国语·全36集）",
      "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC8yODY5Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMTA3LTEvNjNkZjM0ODI2YTBlZWQ4OWVlODk2NjQ4NTg4OTQ3ZjYuanBn"
   },
   {
    "name": "今天是太阳雨",
@@ -2408,7 +2506,8 @@
      "title": "今天是太阳雨（佳片网·国语）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyNTA0Ny5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MTEwNi0xL2FjOTdmYmVkM2E1ZGUxNTZkYTdjM2IzNGIyNmJjOGUyLmpwZw=="
   },
   {
    "name": "危险关系",
@@ -2436,7 +2535,8 @@
      "title": "危险关系（jiujusz.com·国语）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTE0MDY1Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYwNTAzLTEvNWM5YzZjNjk3YzA5YzYzM2EwOGI1YjgxYjExYmJlNmUuanBn"
   },
   {
    "name": "药屋少女的呢喃 第三季",
@@ -2458,7 +2558,8 @@
      "title": "药屋少女的呢喃 第三季（gdkebang.com）",
      "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzExOTQ3OC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjYxMDAyLTEvYTQ0YjAyYzhjYTZkNjNmNWMyMDVmZjhhZWUwYjUyNjkud2VicA=="
   },
   {
    "name": "逐玉",
@@ -2477,7 +2578,8 @@
      "title": "逐玉（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTExMzMxLmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDMwNi0xL2FjMDIyYjIwYTgwZTRmMzYyYmYxMmNhMjE0ZjkyMTQ3LmpwZw=="
   },
   {
    "name": "交锋",
@@ -2500,7 +2602,8 @@
      "title": "交锋（jiujusz.com）",
      "url": "b64:aHR0cHM6Ly9qaXVqdXN6LmNvbS92b2RkZXRhaWwvMTA1MzE2Lmh0bWw="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI2MDUxNC0xLzI2NDEwYWZjNjAxZmRkNGNlYjRiM2MyMDM5YmQ1MjBhLmpwZw=="
   },
   {
    "name": "狮子山下",
@@ -2519,26 +2622,22 @@
    "desc": "香港电台（RTHK）电视部自1972年10月首播的经典实况电视剧单元剧系列，被公认为港剧黄金年代的标杆与香港社会的活历史。早期围绕黄大仙横头磡徙置区老知识分子“德叔”一家，1977年后转为独立单元剧，以“单元故事”写尽香港草根市民的苦乐与时代变迁，主题曲《狮子山下》（顾嘉煇曲、黄霑词、罗文唱）成为一代香港精神象征。全系列粤语原声。",
    "links": [
     {
-     "title": "《狮子山下》经典重温（1973）第1集：导读+《马路寻宝》B站（粤语原声·全字幕）",
-     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMWtLNDExVjdQcS8="
+     "site": "酷客影院",
+     "title": "狮子山下的故事国语",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzM2MjU5Lmh0bWw="
     },
     {
-     "title": "《狮子山下》经典重温（1973）第2集：《永无宁日》+《老友记》+《四轮与八轮》B站（粤语原声·全字幕）",
-     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMTdENHkxWDdudS8="
+     "site": "酷客影院",
+     "title": "狮子山下的故事粤语",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzM2MjU4Lmh0bWw="
     },
     {
-     "title": "《狮子山下·老犁》(1978) B站（粤语原声·方育平导演）",
-     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMXNRRFBZSEVuVi8="
-    },
-    {
-     "title": "《狮子山下·渔家》(1975) B站（粤语原声·石坚/郭锋主演）",
-     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMU1nNEM2ekVrSC8="
-    },
-    {
-     "title": "《狮子山下》之《下一代》(1979·全5集单元故事) B站（粤语原声·任达华/郑裕玲/郑则仕/吕良伟主演）",
-     "url": "b64:aHR0cHM6Ly93d3cuYmlsaWJpbGkuY29tL3ZpZGVvL0JWMTZjNDExVDdkcy8="
+     "site": "酷客影院",
+     "title": "狮子山下2022",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEwMTM2NC5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9iYW9mZW5nLjYwbWh3LmNvbS91cGxvYWQvdm9kLzIwMjUxMDE5LTgvYjU2MmVmNjZhOTdiYjQ0OWVkZGQ0ZWM4ZjU5ZjhlNTIuanBn"
   },
   {
    "name": "弩哥传",
@@ -2567,20 +2666,9 @@
     {
      "title": "天狼影院·第三季（2025·7集·原声）",
      "url": "b64:aHR0cHM6Ly9tLmppdWp1c3ouY29tL3ZvZGRldGFpbC82ODUzLmh0bWw="
-    },
-    {
-     "title": "极速影视·第一季（2023·5集·原声）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIzODIxLmh0bWw="
-    },
-    {
-     "title": "极速影视·第二季（2024·6集·原声）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzIyMjgxLmh0bWw="
-    },
-    {
-     "title": "极速影视·第三季（2025·7集·原声）",
-     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzY4MTkuaHRtbA=="
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0xNi8zZDUzMWI5N2NlMThhNTBiZmNmODRlZmNlZWExYzMzZC5qcGc="
   },
   {
    "name": "失眠",
@@ -2607,7 +2695,8 @@
      "title": "失眠（酷客影院·国语）",
      "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzEwODQ4Ni5odG1s"
     }
-   ]
+   ],
+   "cover": "b64:aHR0cHM6Ly9zdW9uaS42MG1ody5jb20vdXBsb2FkL3ZvZC8yMDI1MTAxNi0yMi9mZjJlOWQxNDEyZmI4NzNmODIwNDAxZmJhMmQwN2E5Ni5qcGc="
   }
  ]
 }
