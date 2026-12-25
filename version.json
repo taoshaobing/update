@@ -1,13 +1,13 @@
 {
- "versionCode": 40,
- "versionName": "2.30.0",
- "notes": "剧库卡片加真实剧照封面（101/109 部有封面，磁盘缓存离线可看）；无封面剧保留渐变占位色块。",
- "size": 24386211,
+ "versionCode": 41,
+ "versionName": "2.31.0",
+ "notes": "① 连续剧播完自动播放下一集，本集结束前90秒右下角出现「下一集」按钮；② 设置页新增「最近搜片记录（近7天）」；③ 修复大猫影院(gdkebang)反爬导致部分剧（如《三悦有了新工作》）无法解析直链、不能默认全屏播放的问题。",
+ "size": 24402887,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-21 09:04"
+ "published": "2026-12-25 17:46"
 }
