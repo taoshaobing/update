@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 149,
- "generated": "2026-12-18 15:07:13",
+ "version": 150,
+ "generated": "2026-12-25 15:45:32",
  "dramas": [
   {
    "name": "烟囱小镇的普佩尔",
@@ -2725,6 +2725,79 @@
     }
    ],
    "cover": "https://baofeng.60mhw.com/upload/vod/20251020-25/d84e8de3eef11541ab6c603cc4e088bc.jpg"
+  },
+  {
+   "name": "此刻的生活",
+   "orig": "",
+   "year": "2026",
+   "episodes": 30,
+   "genre": "都市 / 家庭",
+   "rating": "",
+   "region": "国剧",
+   "cast": [
+    "唐嫣",
+    "彭冠英",
+    "俞飞鸿",
+    "古力娜扎",
+    "朱珠",
+    "张歆艺"
+   ],
+   "desc": "胡坤执导的都市女性群像剧（改自小说《不理想的妻子》）。券商分析师陈岩（唐嫣 饰）为女儿教育掏空积蓄贷款买下别墅，却撞上烂尾楼与高额月供，还要在顶层太太圈里找资源；俞飞鸿、朱珠、古力娜扎、张歆艺等群像出演。2026-12-03 央视八套＋腾讯视频开播，全30集。",
+   "links": [
+    {
+     "title": "此刻的生活（酷客影院·国语）",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzE0MDE5Ny5odG1s"
+    }
+   ],
+   "cover": "https://suoni.60mhw.com/upload/vod/20261203-1/0ac0813ec6504044ae7b73cc7c0b112d.jpg"
+  },
+  {
+   "name": "云初令",
+   "orig": "",
+   "year": "2026",
+   "episodes": 24,
+   "genre": "古装 / 重生 / 复仇",
+   "rating": "",
+   "region": "国剧",
+   "cast": [
+    "虞书欣",
+    "张云龙",
+    "张天阳",
+    "曾宥臻",
+    "邵芸"
+   ],
+   "desc": "改编自朝云紫同名小说，朱锐斌执导。将门嫡女云初（虞书欣 饰）前世被夫家背叛毒杀，重生后携记忆重开死局、清算仇人，并与三皇子楚翊（张云龙 饰）联手平定朝堂。2026-12-09 爱奇艺独播，全24集。",
+   "links": [
+    {
+     "title": "云初令（酷客影院·国语）",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzE0MDUxMS5odG1s"
+    }
+   ],
+   "cover": "https://suoni.60mhw.com/upload/vod/20261209-1/eb8363fb0aefa68dff1b54cb46f44eb5.jpg"
+  },
+  {
+   "name": "疾风劲草",
+   "orig": "",
+   "year": "2026",
+   "episodes": 12,
+   "genre": "悬疑 / 犯罪",
+   "rating": "",
+   "region": "国剧",
+   "cast": [
+    "郭京飞",
+    "宋茜",
+    "曹骏",
+    "惠英红",
+    "黄觉"
+   ],
+   "desc": "郑晓龙总导演、金晔执导的国安反间谍剧。隐姓埋名十四年的沈放（郭京飞 饰）与妻子林妍柒（宋茜 饰）被一桩旧案重新卷入，小城烟火里藏着谍战暗流。2026-12-04 央视八套次黄档＋优酷开播，全12集。",
+   "links": [
+    {
+     "title": "疾风劲草（酷客影院·国语）",
+     "url": "b64:aHR0cHM6Ly96anlvbmdhby5jb20vdm9kZGV0YWlsLzE0MDI1Mi5odG1s"
+    }
+   ],
+   "cover": "https://suoni.60mhw.com/upload/vod/20261204-1/4c5fe70d1431bf0f09452e63c567f232.jpg"
   }
  ]
 }
