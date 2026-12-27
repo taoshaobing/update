@@ -1,13 +1,13 @@
 {
- "versionCode": 43,
- "versionName": "2.33.0",
- "notes": "① 剧卡封面底部显示断点进度（进度条+第X集 xx%）+ 右下角续播小图标（点击直接续播，不进详情页）；② 顶部「继续观看」栏取消；剧库排序改为：正在追的在前 → 其它按入库顺序 → 已追完的最后；新剧显示 NEW 标（保持2周）；③ 点集数秒开播放器（播放器内解析，不再等解析完才弹界面）+ 解析结果20分钟缓存 + 修复启动时网络检查阻塞其它操作；④ 播放器全屏优化（系统栏隐藏更彻底、刘海屏铺满、画面铺满不留黑边）。",
- "size": 24405448,
+ "versionCode": 44,
+ "versionName": "2.33.1",
+ "notes": "① 修复播放器全屏后画面比例不对（改回 RESIZE_MODE_FIT 保持原始比例，不再拉伸变形）；② 剧卡封面进度条改为蓝色（#3D7EFF）。",
+ "size": 24405452,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-27 12:00"
+ "published": "2026-12-27 12:24"
 }
