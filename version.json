@@ -1,13 +1,13 @@
 {
- "versionCode": 45,
- "versionName": "2.34.0",
- "notes": "① 轻量化大改造：去掉 Python 运行时（Chaquopy 18MB），解析核心改写为 Java，开启 R8 压缩 → APK 24.4MB 降到 1.75MB（-93%）、启动更快；功能保持不变。② 新增「📺 网上电视」入口（标题栏 烧饼刷剧 旁）：按国家/地区分层（23 个国家地区 · 615 个频道，来自 iptv-org 公开直播列表），点频道直接播放。",
- "size": 1754166,
+ "versionCode": 46,
+ "versionName": "2.34.1",
+ "notes": "修复 v2.34.0 所有链接不能直接播放：① Java 版解析里 Matcher.find() 被连续调用两次导致 player_aaaa 匹配丢失（已修）；② 反爬站点 301 换域名跳转后 Cookie 头丢失 → 改用跳转后的最终地址重试（gdkebang 等源恢复）。实测 12/12 部剧可解析直链。",
+ "size": 1754158,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-27 13:39"
+ "published": "2026-12-27 19:46"
 }
