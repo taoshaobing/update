@@ -1,13 +1,13 @@
 {
- "versionCode": 42,
- "versionName": "2.32.0",
- "notes": "① 断点续播+首页「继续观看」；② 多源自动回退（前一个源失败自动试下一个）；③ 播放失败一键反馈（源失效→自动换源）；④ 播放器右侧选集面板（点「选集」或屏幕右缘左滑呼出）；⑤ 片源池扩容：新增 热剧TV/策驰/蓝月/衣中双 4 站 + 反爬加强（UA 兜底重试、cookie 通用处理）。",
- "size": 24403843,
+ "versionCode": 43,
+ "versionName": "2.33.0",
+ "notes": "① 剧卡封面底部显示断点进度（进度条+第X集 xx%）+ 右下角续播小图标（点击直接续播，不进详情页）；② 顶部「继续观看」栏取消；剧库排序改为：正在追的在前 → 其它按入库顺序 → 已追完的最后；新剧显示 NEW 标（保持2周）；③ 点集数秒开播放器（播放器内解析，不再等解析完才弹界面）+ 解析结果20分钟缓存 + 修复启动时网络检查阻塞其它操作；④ 播放器全屏优化（系统栏隐藏更彻底、刘海屏铺满、画面铺满不留黑边）。",
+ "size": 24405448,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-26 15:38"
+ "published": "2026-12-27 12:00"
 }
