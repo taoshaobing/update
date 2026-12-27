@@ -1,13 +1,13 @@
 {
- "versionCode": 46,
- "versionName": "2.34.1",
- "notes": "修复 v2.34.0 所有链接不能直接播放：① Java 版解析里 Matcher.find() 被连续调用两次导致 player_aaaa 匹配丢失（已修）；② 反爬站点 301 换域名跳转后 Cookie 头丢失 → 改用跳转后的最终地址重试（gdkebang 等源恢复）。实测 12/12 部剧可解析直链。",
- "size": 1754158,
+ "versionCode": 47,
+ "versionName": "2.35.0",
+ "notes": "① 剧库页新增「↑ 回顶」悬浮按钮（列表下滚超过4行才出现，点击回到顶部）；② 播放器新增「投屏 📺」：DLNA 投屏（把视频地址推送给电视/盒子播放，非镜像），搜索局域网 MediaRenderer 设备→选择设备→电视开始播放。",
+ "size": 1758194,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-27 19:46"
+ "published": "2026-12-27 20:43"
 }
