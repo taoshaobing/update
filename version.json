@@ -1,13 +1,13 @@
 {
- "versionCode": 44,
- "versionName": "2.33.1",
- "notes": "① 修复播放器全屏后画面比例不对（改回 RESIZE_MODE_FIT 保持原始比例，不再拉伸变形）；② 剧卡封面进度条改为蓝色（#3D7EFF）。",
- "size": 24405452,
+ "versionCode": 45,
+ "versionName": "2.34.0",
+ "notes": "① 轻量化大改造：去掉 Python 运行时（Chaquopy 18MB），解析核心改写为 Java，开启 R8 压缩 → APK 24.4MB 降到 1.75MB（-93%）、启动更快；功能保持不变。② 新增「📺 网上电视」入口（标题栏 烧饼刷剧 旁）：按国家/地区分层（23 个国家地区 · 615 个频道，来自 iptv-org 公开直播列表），点频道直接播放。",
+ "size": 1754166,
  "urls": [
   "https://gh-proxy.com/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.net/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://ghproxy.cc/https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk",
   "https://raw.githubusercontent.com/taoshaobing/update/main/shaobing.apk"
  ],
- "published": "2026-12-27 12:24"
+ "published": "2026-12-27 13:39"
 }
