@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 151,
- "generated": "2026-12-27 11:45:12",
+ "version": 152,
+ "generated": "2026-12-28 14:10:00",
  "dramas": [
   {
    "name": "烟囱小镇的普佩尔",
@@ -2911,6 +2911,82 @@
    ],
    "cover": "https://suoni.60mhw.com/upload/vod/20261204-1/4c5fe70d1431bf0f09452e63c567f232.jpg",
    "added": "2026-12-25"
+  },
+  {
+   "name": "重返你的球场",
+   "orig": "On Your Ground / 너의 그라운드",
+   "year": "2026",
+   "episodes": 10,
+   "genre": "韩剧 / 爱情 / 运动 / 职场",
+   "rating": "",
+   "region": "韩剧",
+   "cast": [
+    "韩孝周",
+    "孔明",
+    "盛骏",
+    "金新绿",
+    "千周安",
+    "郑敏儿",
+    "李正民",
+    "朱钟赫",
+    "赵汉哲",
+    "权胜宇"
+   ],
+   "desc": "MBC 金土剧。高中初恋 13 年后重逢：徐熙胜（韩孝周 饰）是从未败诉的王牌律师，转行成为职棒经纪人；姜海焕（孔明 饰）是曾登上美国职棒大联盟的天才投手，因意外停摆两年。昔日的恋人如今是经纪人与球员，她陪他重新站上投手丘。2026-12-25 首播，全 10 集，HBO Max 同步上线。",
+   "links": [
+    {
+     "title": "重返你的球场（极速影视·韩语）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzExNTgwNy5odG1s"
+    },
+    {
+     "title": "重返你的球场（酷客影院·韩语）",
+     "url": "b64:aHR0cHM6Ly93d3cuemp5b25nYW8uY29tL3ZvZGRldGFpbC8xNDE0NTcuaHRtbA=="
+    },
+    {
+     "title": "重返你的球场（柚子影视·韩语）",
+     "url": "b64:aHR0cHM6Ly93d3cubGFueXV6eC5jb20vdm9kZGV0YWlsLzExNTgzNi5odG1s"
+    },
+    {
+     "title": "重返你的球场（星辰影院·韩语）",
+     "url": "b64:aHR0cHM6Ly93d3cuaXpob25nc2h1YW5nLmNvbS92b2RkZXRhaWwvMTM0ODQyLmh0bWw="
+    },
+    {
+     "title": "重返你的球场（大猫影院·韩语）",
+     "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzEyOTE2NS5odG1s"
+    }
+   ],
+   "cover": "https://pic.wujintupian.com/upload/vod/20261225-1/a4b261afafaf9c1986ee032e25bc47d1.jpg",
+   "added": "2026-12-28"
+  },
+  {
+   "name": "妙笔生花",
+   "orig": "The Words",
+   "year": "2012",
+   "episodes": 1,
+   "genre": "美剧 / 剧情 / 悬疑 / 爱情",
+   "rating": "",
+   "region": "美剧",
+   "cast": [
+    "布莱德利·库珀",
+    "佐伊·索尔达娜",
+    "杰瑞米·艾恩斯",
+    "奥利维亚·王尔德",
+    "本·巴恩斯",
+    "丹尼斯·奎德"
+   ],
+   "desc": "2012 年美国悬疑爱情片（The Words），《创：战纪》两位编剧布莱恩·克鲁格曼与李·斯特恩斯奥的导演处女作。落魄作家罗里（布莱德利·库珀 饰）在旧公文包里发现一份绝妙手稿，据为己有后一举成名；一位神秘老人（杰瑞米·艾恩斯 饰）出现，自称才是手稿的真正作者。面对名利与良知，他该如何抉择。",
+   "links": [
+    {
+     "title": "妙笔生花（酷客影院·英语中字）",
+     "url": "b64:aHR0cHM6Ly93d3cuemp5b25nYW8uY29tL3ZvZGRldGFpbC8xOTc2NS5odG1s"
+    },
+    {
+     "title": "妙笔生花（大猫影院·英语中字）",
+     "url": "b64:aHR0cHM6Ly9nZGtlYmFuZy5jb20vdm9kZGV0YWlsLzExMDMzLmh0bWw="
+    }
+   ],
+   "cover": "https://baofeng.60mhw.com/upload/vod/20251020-5/17f31b02573208b267789192c6df228f.jpg",
+   "added": "2026-12-28"
   }
  ]
 }
