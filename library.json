@@ -1,7 +1,7 @@
 {
  "title": "烧饼刷剧-内置剧库",
- "version": 152,
- "generated": "2026-12-28 14:10:00",
+ "version": 153,
+ "generated": "2026-12-30 14:08:38",
  "dramas": [
   {
    "name": "烟囱小镇的普佩尔",
@@ -2987,6 +2987,89 @@
    ],
    "cover": "https://baofeng.60mhw.com/upload/vod/20251020-5/17f31b02573208b267789192c6df228f.jpg",
    "added": "2026-12-28"
+  },
+  {
+   "name": "心诉",
+   "orig": "",
+   "year": "2026",
+   "episodes": 30,
+   "genre": "剧情 / 律政 / 都市",
+   "rating": "",
+   "region": "国剧",
+   "cast": [
+    "阿如那",
+    "陈瑶",
+    "董维嘉",
+    "王策",
+    "孙千",
+    "许龄月",
+    "张可盈",
+    "李茂",
+    "王煜",
+    "涂松岩"
+   ],
+   "desc": "2026 年国产律政剧，王之执导，阿如那、陈瑶领衔主演。冷静理智的检察官徐如林在庭审中重逢昔日徒弟罗迅——三年前因一桩旧案离开检察院的她如今已是律师，带着「打败徐如林」的目标归来。师徒屡屡交手，对峙的尖刺被逐渐软化，误会消融，二人在不同阵营里共同守护内心的正义。全30集。",
+   "links": [
+    {
+     "title": "心诉（极速影视·国语·全30集）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzExNTM5NC5odG1s"
+    },
+    {
+     "title": "心诉（酷客影院·国语·全30集）",
+     "url": "b64:aHR0cHM6Ly93d3cuemp5b25nYW8uY29tL3ZvZGRldGFpbC8xNDEwNDUuaHRtbA=="
+    },
+    {
+     "title": "心诉（策驰影院·国语·全30集）",
+     "url": "b64:aHR0cHM6Ly93d3cubm9uZ3lvdWtlamkuY29tL3ZvZGRldGFpbC8xMTE2NjEuaHRtbA=="
+    },
+    {
+     "title": "心诉（柚子影视·国语·全30集）",
+     "url": "b64:aHR0cHM6Ly93d3cubGFueXV6eC5jb20vdm9kZGV0YWlsLzExNTM5Ni5odG1s"
+    }
+   ],
+   "cover": "https://suoni.60mhw.com/upload/vod/20261218-1/0d9aca27c89fc2ca0c57331743764043.jpg",
+   "added": "2026-12-30"
+  },
+  {
+   "name": "莲花楼",
+   "orig": "Mysterious Lotus Casebook",
+   "year": "2023",
+   "episodes": 40,
+   "genre": "古装 / 武侠 / 悬疑",
+   "rating": "8.5",
+   "region": "国剧",
+   "cast": [
+    "成毅",
+    "曾舜晞",
+    "肖顺尧",
+    "陈都灵",
+    "王鹤润"
+   ],
+   "desc": "2023 年古装武侠悬疑剧，郭虎、任海涛执导，成毅、曾舜晞、肖顺尧领衔主演，改编自藤萍小说《吉祥纹莲花楼》。十年前四顾门门主李相夷与金鸳盟盟主笛飞声东海一战双双消失；十年后乡间游医李莲花拖着莲花楼行走世间，与热血少年方多病、劲敌笛飞声结伴共破江湖奇案。全40集。",
+   "links": [
+    {
+     "title": "莲花楼（极速影视·国语·全40集）",
+     "url": "b64:aHR0cHM6Ly9qaWViYW5nOC5jb20vdm9kZGV0YWlsLzM5Njg0Lmh0bWw="
+    },
+    {
+     "title": "莲花楼（酷客影院·国语·全40集）",
+     "url": "b64:aHR0cHM6Ly93d3cuemp5b25nYW8uY29tL3ZvZGRldGFpbC8zODEwLmh0bWw="
+    },
+    {
+     "title": "莲花楼（策驰影院·国语·全40集）",
+     "url": "b64:aHR0cHM6Ly93d3cubm9uZ3lvdWtlamkuY29tL3ZvZGRldGFpbC80MzEwNS5odG1s"
+    },
+    {
+     "title": "莲花楼（柚子影视·国语·全40集）",
+     "url": "b64:aHR0cHM6Ly93d3cubGFueXV6eC5jb20vdm9kZGV0YWlsLzQwNzUyLmh0bWw="
+    },
+    {
+     "title": "莲花楼（星辰影院·国语·全40集）",
+     "url": "b64:aHR0cHM6Ly93d3cuaXpob25nc2h1YW5nLmNvbS92b2RkZXRhaWwvMTg5NTcuaHRtbA=="
+    }
+   ],
+   "cover": "https://baofeng.60mhw.com/upload/vod/20251019-28/08dd51e0b3dea763341e5534f9057bb0.jpg",
+   "added": "2026-12-30"
   }
  ]
 }
